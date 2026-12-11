@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Assisted Living Ledger</title>
+    <link>https://theassistedlivingledger.com/</link>
+    <description>Reporting on assisted living staffing, community operations and emergency planning.</description>
+    <language>en-US</language>
+    <atom:link href="https://theassistedlivingledger.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Did the laundry room make it into the energy report?</title>
+      <link>https://theassistedlivingledger.com/articles/laundry-room-energy-report/</link>
+      <guid isPermaLink="false">assisted-living-ledger:article:laundry-room-energy-report</guid>
+      <pubDate>Fri, 11 Dec 2026 00:44:46 GMT</pubDate>
+      <description>An omitted wing can make an assisted living building look 20% more energy-intensive on paper. Two records can settle the question.</description>
+    </item>
+    <item>
+      <title>When a family asks for the monthly price, which month do you quote?</title>
+      <link>https://theassistedlivingledger.com/articles/first-month-tour-quote/</link>
+      <guid isPermaLink="false">assisted-living-ledger:article:first-month-tour-quote</guid>
+      <pubDate>Fri, 11 Dec 2026 00:41:31 GMT</pubDate>
+      <description>A first invoice and a typical month can tell two different stories. Put both on the tour sheet.</description>
+    </item>
+    <item>
+      <title>What the morning shift knows that the census misses</title>
+      <link>https://theassistedlivingledger.com/articles/morning-shift/</link>
+      <guid isPermaLink="false">assisted-living-ledger:article:morning-shift</guid>
+      <pubDate>Thu, 10 Dec 2026 22:24:25 GMT</pubDate>
+      <description>Two communities can have the same number of occupied apartments and very different mornings.</description>
+    </item>
+    <item>
+      <title>A family brings an inspection report to the tour. Which date are they looking at?</title>
+      <link>https://theassistedlivingledger.com/articles/reading-inspection-history/</link>
+      <guid isPermaLink="false">assisted-living-ledger:article:reading-inspection-history</guid>
+      <pubDate>Thu, 10 Dec 2026 22:24:25 GMT</pubDate>
+      <description>A visit date, a finding and its follow-up answer different questions.</description>
+    </item>
+    <item>
+      <title>When another community evacuates to yours, who answers the door?</title>
+      <link>https://theassistedlivingledger.com/articles/receiving-community/</link>
+      <guid isPermaLink="false">assisted-living-ledger:article:receiving-community</guid>
+      <pubDate>Thu, 10 Dec 2026 22:24:25 GMT</pubDate>
+      <description>The receiving shift has its own work before the first vehicle arrives.</description>
+    </item>
+  </channel>
+</rss>
