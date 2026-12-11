@@ -1,2 +1,2 @@
-# the-assisted-living-ledger
-Assisted Living Ledger, the trade publication for community operators.
+# Assisted Living Ledger
+Independent trade reporting for assisted living community owners and administrators.
